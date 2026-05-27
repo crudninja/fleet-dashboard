@@ -8,6 +8,15 @@ Open **`fleet_dashboard.html`** in any browser, or regenerate it:
 python3 fleet_dashboard.py
 ```
 
+### Publish to GitHub
+
+```bash
+gh auth login          # one-time, opens browser
+./publish.sh           # creates public repo and pushes
+```
+
+Override the repo name: `./publish.sh my-fleet-dashboard`
+
 ## What's included
 
 | File | Description |
